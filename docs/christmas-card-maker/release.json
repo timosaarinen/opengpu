@@ -1,0 +1,186 @@
+{
+  "version": "0.1.0",
+  "buildNumber": "1",
+  "variant": "web-free",
+  "status": "early-access",
+  "app": "0fe514a6c0258634771d78d99aa48bf277919d69",
+  "fgpu": "4a2a5a6eeacdf194a9ade2323a65a2139e14e843",
+  "scenes": [
+    {
+      "id": 0,
+      "name": "Cottage"
+    },
+    {
+      "id": 1,
+      "name": "Riverlight"
+    }
+  ],
+  "deferred": [
+    "forest/forest_ground.pack",
+    "fonts/GreatVibes-Regular.mtsdf.json",
+    "fonts/GreatVibes-Regular.mtsdf.png"
+  ],
+  "wasmExports": [
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y",
+    "z",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V"
+  ],
+  "previewEntrypoints": [
+    "_snowman_web_atlas",
+    "_snowman_web_atlas_height",
+    "_snowman_web_atlas_width",
+    "_snowman_web_control_box",
+    "_snowman_web_control_count",
+    "_snowman_web_control_label",
+    "_snowman_web_control_state",
+    "_snowman_web_daylight",
+    "_snowman_web_dispose",
+    "_snowman_web_draft",
+    "_snowman_web_draw_editor",
+    "_snowman_web_draw_preview",
+    "_snowman_web_edit_cancel",
+    "_snowman_web_edit_done",
+    "_snowman_web_editing",
+    "_snowman_web_editor_action",
+    "_snowman_web_editor_init",
+    "_snowman_web_field",
+    "_snowman_web_free_overlay",
+    "_snowman_web_greeting_font",
+    "_snowman_web_init",
+    "_snowman_web_open_forest",
+    "_snowman_web_portrait",
+    "_snowman_web_quad_count",
+    "_snowman_web_quads",
+    "_snowman_web_raster_overlay",
+    "_snowman_web_revision",
+    "_snowman_web_scene",
+    "_snowman_web_text_error",
+    "_snowman_web_text_input"
+  ],
+  "files": {
+    "main.mjs": {
+      "bytes": 14260,
+      "gzipBytes": 5781,
+      "sha256": "c9b9559b024d435a42777cf4437e66871bc081b002c67cb4fd638f79ab0de22c"
+    },
+    "cottage-worker.mjs": {
+      "bytes": 4707,
+      "gzipBytes": 2091,
+      "sha256": "bfc45fa2af677e7efc85141dbd22d7d192c561c72651afeae4abe1b27bf47bd5"
+    },
+    "cottage.mjs": {
+      "bytes": 40331,
+      "gzipBytes": 14062,
+      "sha256": "447c800c4c59ae59bc1813f3c79f56c15714a64e55afb8cee31fd9f2d7cdc5d6"
+    },
+    "style.css": {
+      "bytes": 3088,
+      "gzipBytes": 1255,
+      "sha256": "730ca22f191e3c6bcee473700cfef18c696768f17a1e8ab35454eb39fe941f9f"
+    },
+    "editor.html": {
+      "bytes": 1524,
+      "gzipBytes": 771,
+      "sha256": "6a02076f932a143926ddf0233907b03c7efd345318efd62ea06e1e73e536cf85"
+    },
+    "privacy.html": {
+      "bytes": 817,
+      "gzipBytes": 484,
+      "sha256": "bc7c6ae554f8f69dff2986359a46d367572f37097b7bc1e5621c8751e1384b9b"
+    },
+    "support.html": {
+      "bytes": 656,
+      "gzipBytes": 425,
+      "sha256": "550f17845e61ceb91934d5528db85c12a77ad41b2da4a2065b3c45160fc82fa2"
+    },
+    "credits.html": {
+      "bytes": 1349,
+      "gzipBytes": 751,
+      "sha256": "c6747a658243a8379c506a362d7db74b893a2ae3a812f447655720e409325c55"
+    },
+    "cottage.wasm": {
+      "bytes": 925947,
+      "gzipBytes": 408328,
+      "sha256": "09e188c97059476c22b1f4d40d1d2e49c8190b1944e906e0767068ce15d45ec3"
+    },
+    "poster.webp": {
+      "bytes": 40184,
+      "gzipBytes": 40217,
+      "sha256": "ab80d811a3b0de178253adfd1244c3bfa4328beb0806cc6114b640907434d912"
+    },
+    "forest/forest_ground.pack": {
+      "bytes": 10562617,
+      "gzipBytes": 10563115,
+      "sha256": "1a41c31b425f4a35f52d90287c029d568640105f1325329693187d739cb6b68b"
+    },
+    "fonts/Lato-Regular.mtsdf.json": {
+      "bytes": 487796,
+      "gzipBytes": 35555,
+      "sha256": "aee4c91298ad79bd07a2fc200b55d3c6967a58e339044f7e341585c0c1717a82"
+    },
+    "fonts/Lato-Regular.mtsdf.png": {
+      "bytes": 313236,
+      "gzipBytes": 307815,
+      "sha256": "67d2178aa2ec71321bb105a2f2c6121ea3645e5b38bd98d3fa4ceaf486b351e3"
+    },
+    "fonts/lato-OFL.txt": {
+      "bytes": 4407,
+      "gzipBytes": 1989,
+      "sha256": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e"
+    },
+    "fonts/GreatVibes-Regular.mtsdf.json": {
+      "bytes": 73836,
+      "gzipBytes": 9256,
+      "sha256": "d3170466143bff2eb14af1db0c8e0e0b44418f18e2c6b52e72c001072817f5d0"
+    },
+    "fonts/GreatVibes-Regular.mtsdf.png": {
+      "bytes": 1187307,
+      "gzipBytes": 1163897,
+      "sha256": "68b1b9a24a71ca987fe2f39230b2653a491fef37df6318d04559372220221706"
+    },
+    "fonts/greatvibes-OFL.txt": {
+      "bytes": 4399,
+      "gzipBytes": 1976,
+      "sha256": "61093a21f5e63dedf54222b3c09997e54c0fe43e3851d21386e02ddcbc246d49"
+    },
+    "notices.txt": {
+      "bytes": 13336,
+      "gzipBytes": 4335,
+      "sha256": "1231e98935c1461e6af66b42595eaaa9c7bf3b69245ca608f80a94c009956a4c"
+    }
+  },
+  "runtime": "v0.1.0-07fb6c64b5f9322c",
+  "packageSha256": "07fb6c64b5f9322cf18d8392e27fa5c425152e0cbe25d0fbc4523bc41149b169",
+  "landingSha256": "80a3ad7cd27a4aa8a195d5b83d1c120003dd9014ff54f3865269e6d69dd7c122"
+}

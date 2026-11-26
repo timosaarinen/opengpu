@@ -43,3 +43,14 @@ ESPCN reconstruction and motion-guided frame interpolation; it is not NVIDIA DLS
 or AMD FSR. Model provenance and the Apache-2.0 license ship under
 `docs/tuonela/models/`. `docs/tuonela/release.json` identifies the exact app and
 shared-library revisions. Quality and performance are still under evaluation.
+
+## Christmas Card Maker 2026
+
+Try the [free browser demo](https://timosaarinen.github.io/opengpu/christmas-card-maker/)
+to personalize a Cottage or Riverlight card. The preview is watermarked.
+Image and video rendering are available in the full edition when it ships.
+
+`docs/christmas-card-maker/` contains the generated public runtime. The
+product page loads one versioned runtime directory. The
+[release manifest](https://timosaarinen.github.io/opengpu/christmas-card-maker/release.json)
+records the variant, source revisions and file hashes.
