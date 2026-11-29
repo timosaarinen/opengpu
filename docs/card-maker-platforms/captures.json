@@ -2724,5 +2724,337 @@
       844,
       390
     ]
+  },
+  {
+    "platform": "Windows",
+    "screen": "Editor",
+    "width": 3840,
+    "height": 2160,
+    "device": "Premium 4K",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/editor-4k-fab45b0caa183231.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "Studio",
+    "width": 3840,
+    "height": 2160,
+    "device": "Premium 4K",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/studio-4k-5c2138a2880c0263.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "About",
+    "width": 3840,
+    "height": 2160,
+    "device": "Premium 4K",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/about-4k-622f99657edeca51.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "Lite popup",
+    "width": 3840,
+    "height": 2160,
+    "device": "Lite 4K",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/upgrade-4k-490e83037b16660b.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "Editor",
+    "width": 1920,
+    "height": 1080,
+    "device": "Premium 1080p",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/editor-1080p-d6c1b908b4727b05.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "Studio",
+    "width": 1920,
+    "height": 1080,
+    "device": "Premium 1080p",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/studio-1080p-34516c7753e59ddf.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "About",
+    "width": 1920,
+    "height": 1080,
+    "device": "Premium 1080p",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/about-1080p-aabfd5cb1031ab6a.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "Lite popup",
+    "width": 1920,
+    "height": 1080,
+    "device": "Lite 1080p",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/upgrade-1080p-d91051e93d530fee.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "Editor",
+    "width": 2560,
+    "height": 1080,
+    "device": "Premium Ultrawide",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/editor-ultrawide-53e7128cde09b401.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "Studio",
+    "width": 2560,
+    "height": 1080,
+    "device": "Premium Ultrawide",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/studio-ultrawide-0a9b6c4e67a8a176.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "About",
+    "width": 2560,
+    "height": 1080,
+    "device": "Premium Ultrawide",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/about-ultrawide-9b4181ac82eb5b90.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "Lite popup",
+    "width": 2560,
+    "height": 1080,
+    "device": "Lite Ultrawide",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/upgrade-ultrawide-8e4a78fc2244f410.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "Editor",
+    "width": 900,
+    "height": 1600,
+    "device": "Premium Portrait window",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/editor-portrait-1c71592aa28899f0.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "Studio",
+    "width": 900,
+    "height": 1600,
+    "device": "Premium Portrait window",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/studio-portrait-e2878196b15b5f94.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "About",
+    "width": 900,
+    "height": 1600,
+    "device": "Premium Portrait window",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/about-portrait-db07c99ec3c3d41f.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Windows",
+    "screen": "Lite popup",
+    "width": 900,
+    "height": 1600,
+    "device": "Lite Portrait window",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/upgrade-portrait-92ddddaff65d1b23.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Web desktop",
+    "screen": "Editor",
+    "width": 1920,
+    "height": 1080,
+    "device": "Chromium WEB FREE",
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/webgpu-settled-50f60d8d28b39559.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Web mobile",
+    "screen": "Editor",
+    "width": 780,
+    "height": 1688,
+    "device": "Chromium WEB FREE (phone emulation)",
+    "viewport": [
+      390,
+      844
+    ],
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/webgl2-settled-phone-717f4e969b007d59.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Web desktop",
+    "screen": "Editor",
+    "width": 3840,
+    "height": 2160,
+    "device": "Chromium paid editor",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/editor-cottage-4k-9957b45b0d586f64.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
+  },
+  {
+    "platform": "Web mobile",
+    "screen": "Editor",
+    "width": 780,
+    "height": 1688,
+    "device": "Chromium paid editor (phone emulation)",
+    "viewport": [
+      390,
+      844
+    ],
+    "url": "https://raw.githubusercontent.com/timosaarinen/opengpu/138bdda46ba03ec93700e9048a51ff7e12256097/internal/images/snowman-rc5-21-6a98995/editor-phone-586f82711c641fcd.png",
+    "date": "2026-11-29",
+    "build": {
+      "version": "1.0.0",
+      "number": 5,
+      "revision": "6a98995",
+      "date": "2026-11-29T04:03:20+02:00",
+      "label": "RC5"
+    }
   }
 ]
