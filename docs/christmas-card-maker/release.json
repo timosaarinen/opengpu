@@ -6,7 +6,7 @@
   "variant": "web-free",
   "status": "early-access",
   "stores": [],
-  "app": "07f30409e02579ba22770ae47bb94fb76c994cd8",
+  "app": "26cdeb261f651396eae20259a0258ff75f2fe2ad",
   "fgpu": "038a7e0c22354d9f1e3f8d11832cd9d97586c3a9",
   "scenes": [
     {
@@ -179,9 +179,9 @@
       "sha256": "72d53eb6b94d92dd85f6aca7dce65e6d46e6c519b39ac41c1768a17de8826a9f"
     },
     "style.css": {
-      "bytes": 8296,
-      "gzipBytes": 2691,
-      "sha256": "b3b7042afa861ea1f6b962368d05444522ced47cc2ccf0fcd04f7746d7cfdc96"
+      "bytes": 8233,
+      "gzipBytes": 2669,
+      "sha256": "3de9d5719e7f214d4a778eccfe9c321caf46f506dce8d498e84a8d0f6008f35f"
     },
     "editor.html": {
       "bytes": 1985,
@@ -378,6 +378,11 @@
       "gzipBytes": 51524,
       "sha256": "7decf855e65eb7e09d3da2fdc183b88da3a8d8cf821ceb01d9c2a575c21ae24b"
     },
+    "card.webp": {
+      "bytes": 114288,
+      "gzipBytes": 114341,
+      "sha256": "d9193a9d946dd87875461a00fc8618f593114152b6ace2d5d978f82f3f825aed"
+    },
     "forest/forest_ground.pack": {
       "bytes": 10562617,
       "gzipBytes": 10563115,
@@ -424,7 +429,7 @@
       "sha256": "1231e98935c1461e6af66b42595eaaa9c7bf3b69245ca608f80a94c009956a4c"
     }
   },
-  "runtime": "v1.0.0-b87f28802d1edb6a",
-  "packageSha256": "b87f28802d1edb6a044ae08f49a6409ce5f54c42bec7fc50891c76003c6a7898",
-  "landingSha256": "cd2b677693f5700acd09d865af02c5c2c26a3169a28308b68ee93ea3f7ab5c93"
+  "runtime": "v1.0.0-9074971d66e3d126",
+  "packageSha256": "9074971d66e3d126ba565f08592003cc5c4db6674ef83e634988259a98a6f113",
+  "landingSha256": "d0cc64396e2e06ee51e409276877481c1f02a978cd48e9ebc37dbff208d54dcd"
 }
