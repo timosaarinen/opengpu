@@ -5,7 +5,7 @@
   "publisher": "Timo Saarinen",
   "variant": "web-free",
   "status": "early-access",
-  "app": "8ef8afc8bab03d391297e850f1b4391ca493e20b",
+  "app": "4b482cb9457068a1b06238d50f4e783426f973f6",
   "fgpu": "7e928b2176dd4a148bcc028ce77c2e78460455ab",
   "scenes": [
     {
@@ -76,7 +76,9 @@
     "pa",
     "qa",
     "ra",
-    "sa"
+    "sa",
+    "ta",
+    "ua"
   ],
   "previewEntrypoints": [
     "_snowman_web_atlas",
@@ -105,6 +107,8 @@
     "_snowman_web_greeting_font",
     "_snowman_web_init",
     "_snowman_web_open_forest",
+    "_snowman_web_orbit",
+    "_snowman_web_pointer",
     "_snowman_web_preview_film",
     "_snowman_web_preview_long",
     "_snowman_web_preview_short",
@@ -132,29 +136,29 @@
   ],
   "files": {
     "main.mjs": {
-      "bytes": 24334,
-      "gzipBytes": 9089,
-      "sha256": "05e956a8e341ca0a3e125294567cc7ed0e900ac7b33c023d05a034b48dfc592f"
+      "bytes": 25444,
+      "gzipBytes": 9531,
+      "sha256": "cb2f66927bd098d77567109ebe129de26093c1eb2d1f9461e1773acc68c16bd8"
     },
     "cottage-worker.mjs": {
-      "bytes": 14255,
-      "gzipBytes": 5835,
-      "sha256": "5576dbd2cc4855134be727f6869daf845ab1cf1ccb4cf46b48c1edecb217cb57"
+      "bytes": 14457,
+      "gzipBytes": 5896,
+      "sha256": "f6c2cf5cf71ae5fc144f1587718a48404f7fbd683440a94da612fa6e1fd45cd4"
     },
     "trace-worker.mjs": {
-      "bytes": 2466,
-      "gzipBytes": 1201,
-      "sha256": "472b74c3a2a6c8aa6da425957b0f96c6da0cba6e93a58464891a600413d06a03"
+      "bytes": 2479,
+      "gzipBytes": 1209,
+      "sha256": "6521d398424983647c650f8ac86016a41bc124d18d33d515b021f85fdbf66d88"
     },
     "cottage.mjs": {
-      "bytes": 42840,
-      "gzipBytes": 15078,
-      "sha256": "b5770d6e70abf1b609c5f22048c0acd58ea7536be0199925401427f8a20ffa69"
+      "bytes": 42900,
+      "gzipBytes": 15102,
+      "sha256": "48b58169e012217420d9f7410092278819b49c20fc8f36f0709c98077a1834ab"
     },
     "style.css": {
-      "bytes": 5061,
-      "gzipBytes": 1689,
-      "sha256": "6813ecb4aa994e7514b1c0f1cd4a7e91d814bf54dd0a5780d65215c032e68e77"
+      "bytes": 5216,
+      "gzipBytes": 1737,
+      "sha256": "984c7447cdeddf6d90a726ec5cfa2c220c75fb35ffa0963d3db5e483781541b0"
     },
     "editor.html": {
       "bytes": 1943,
@@ -167,9 +171,9 @@
       "sha256": "01fa03653c35d99a24fcf1ee6973e16d3848495f9f93ee1134838df362ace89d"
     },
     "support.html": {
-      "bytes": 842,
-      "gzipBytes": 515,
-      "sha256": "b5284f9a8f85fabff13382d0189f32f986bbb7a79d0db26a672945e4b2c384eb"
+      "bytes": 869,
+      "gzipBytes": 524,
+      "sha256": "73a203be4c8a737110900f10ae44798bae3737240dff188723238fb1ab2b4076"
     },
     "credits.html": {
       "bytes": 1385,
@@ -177,9 +181,9 @@
       "sha256": "fd523e9ec53fedc6b45f6959a5d8796e3e67693825b17cb70381dc3f49d510b1"
     },
     "cottage.wasm": {
-      "bytes": 993178,
-      "gzipBytes": 434970,
-      "sha256": "ab32fcf287ca00b253dfc94831cbd05ee77492702a39667f71f6e8a301b5607d"
+      "bytes": 999958,
+      "gzipBytes": 437796,
+      "sha256": "ca7d3d49540de2a0db4195822573e89b5e08567052fe9565d86bde9d52a8f356"
     },
     "poster.webp": {
       "bytes": 12300,
@@ -237,7 +241,7 @@
       "sha256": "1231e98935c1461e6af66b42595eaaa9c7bf3b69245ca608f80a94c009956a4c"
     }
   },
-  "runtime": "v1.0.0-92437cdcfeff509f",
-  "packageSha256": "92437cdcfeff509f80fcb35898b34dc2bf60aede2192fabb81692d6bcca02579",
-  "landingSha256": "e42a54737b2b582573ed00171e2abe1cc5b93dc9563371e5215c08849987bdc3"
+  "runtime": "v1.0.0-e54a7fda51930552",
+  "packageSha256": "e54a7fda5193055288b915bb9c90993056d73bc496a1b3f53bafd858c48d1c5c",
+  "landingSha256": "2d55ca29d0c2f1f3f6711bdffde59c04d7e456e3b437d3b0c56ee1823842ce3a"
 }
