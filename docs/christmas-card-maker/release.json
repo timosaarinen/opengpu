@@ -6,7 +6,7 @@
   "variant": "web-free",
   "status": "early-access",
   "stores": [],
-  "app": "7ebf50efbb0dd559583aa5ecffc31535d50e203b",
+  "app": "e023b8e52005d4dde95e07c48344b49302099a2a",
   "fgpu": "038a7e0c22354d9f1e3f8d11832cd9d97586c3a9",
   "scenes": [
     {
@@ -170,9 +170,9 @@
       "sha256": "eb0a5849e632526365ccd9ec9fa80efce1bb40c34afb6045ffa1eb0193cdcc73"
     },
     "cottage-worker.mjs": {
-      "bytes": 18182,
-      "gzipBytes": 7478,
-      "sha256": "80e05271ce338308dbfc3fbc98db7e1674fcd0c58be3ece513c8e0888b472324"
+      "bytes": 18198,
+      "gzipBytes": 7472,
+      "sha256": "fc991e5474307fae01dfe4b2ffceea5f2654abf134cd183f63d81d585b808102"
     },
     "trace-worker.mjs": {
       "bytes": 2492,
@@ -435,7 +435,7 @@
       "sha256": "1231e98935c1461e6af66b42595eaaa9c7bf3b69245ca608f80a94c009956a4c"
     }
   },
-  "runtime": "v1.0.0-446fb36c32cd4b6f",
-  "packageSha256": "446fb36c32cd4b6f879d765baa7e5cdbcb89316cf896d9330eae84c488ab52f2",
-  "landingSha256": "174b5b3412fb2273ba4b95f717d3defeb58f9d4ce904c7bf2633183bd9e31e90"
+  "runtime": "v1.0.0-e5eaf3e8578fb954",
+  "packageSha256": "e5eaf3e8578fb954131b4072f36a0598292bbba0df1b0db549d80911a9519822",
+  "landingSha256": "c42e7ec8e983fa902cb7849a5ff1e270335a4f5a639f464cd33f19cd06a9df5d"
 }
