@@ -6,7 +6,7 @@
   "variant": "web-free",
   "status": "early-access",
   "stores": [],
-  "app": "97b0f35a85521ccbdfdbb5a7ba4782ec14fbc633",
+  "app": "7ebf50efbb0dd559583aa5ecffc31535d50e203b",
   "fgpu": "038a7e0c22354d9f1e3f8d11832cd9d97586c3a9",
   "scenes": [
     {
@@ -165,14 +165,14 @@
   ],
   "files": {
     "main.mjs": {
-      "bytes": 30176,
-      "gzipBytes": 11419,
-      "sha256": "d13ef8c495b8f3eaf646cb8e4887a9f637d19e0006967f5ba3d508c982559c20"
+      "bytes": 30135,
+      "gzipBytes": 11396,
+      "sha256": "eb0a5849e632526365ccd9ec9fa80efce1bb40c34afb6045ffa1eb0193cdcc73"
     },
     "cottage-worker.mjs": {
-      "bytes": 17961,
-      "gzipBytes": 7320,
-      "sha256": "3c058cc3f93e93780d21da946b7c44bf4b940ebeffdb67aa92de75c6a48fa657"
+      "bytes": 18182,
+      "gzipBytes": 7478,
+      "sha256": "80e05271ce338308dbfc3fbc98db7e1674fcd0c58be3ece513c8e0888b472324"
     },
     "trace-worker.mjs": {
       "bytes": 2492,
@@ -185,34 +185,39 @@
       "sha256": "c4940c594fc5b1d522c97f2f8dda433e9f1ed6047f0ba32d776a0c2b5d72209a"
     },
     "style.css": {
-      "bytes": 8233,
-      "gzipBytes": 2669,
-      "sha256": "3de9d5719e7f214d4a778eccfe9c321caf46f506dce8d498e84a8d0f6008f35f"
+      "bytes": 6517,
+      "gzipBytes": 2322,
+      "sha256": "7a6d83872a7948ce578603bb2532f58087207cde1ef6047b5176a9986ddb6fe3"
     },
     "editor.html": {
-      "bytes": 1985,
-      "gzipBytes": 981,
-      "sha256": "47a8ef62e1407a873e8f6eba5ec322172c624007067dcca69dd0de05682a24fa"
+      "bytes": 1779,
+      "gzipBytes": 910,
+      "sha256": "80bf424364fd6824bd92032c08da61537f7cb9852e3926e0518a3bef6c60ebd2"
     },
     "privacy.html": {
-      "bytes": 1026,
-      "gzipBytes": 584,
-      "sha256": "01fa03653c35d99a24fcf1ee6973e16d3848495f9f93ee1134838df362ace89d"
+      "bytes": 1087,
+      "gzipBytes": 617,
+      "sha256": "9a22a439cc2f35e24189f7e7dcbeb18367087de0c405de15f9c3566a8896cb5f"
     },
     "support.html": {
-      "bytes": 869,
-      "gzipBytes": 524,
-      "sha256": "73a203be4c8a737110900f10ae44798bae3737240dff188723238fb1ab2b4076"
+      "bytes": 930,
+      "gzipBytes": 555,
+      "sha256": "d7e43c75362dc06820316f9530636641bd1076b7b88a716e294fbefc4b63057b"
     },
     "credits.html": {
-      "bytes": 1610,
-      "gzipBytes": 840,
-      "sha256": "c6327d6578d132000f1ce9e19e413b9e8bf9062dc021ef48af05b092d9635d07"
+      "bytes": 1671,
+      "gzipBytes": 870,
+      "sha256": "807ad1f0f87e74224cddd196b6e01e816caab30c03f07d2587abba564e268f15"
+    },
+    "favicon.png": {
+      "bytes": 2247,
+      "gzipBytes": 2270,
+      "sha256": "d90141f729d12e03683dd02639621848fe248e189cea3197bcf55f07b4ccd690"
     },
     "typefaces.css": {
-      "bytes": 4055,
-      "gzipBytes": 1053,
-      "sha256": "2a3bc7de6b09f079d92b271314873051b1839dca52e70a298a200beedec3918d"
+      "bytes": 3269,
+      "gzipBytes": 905,
+      "sha256": "9eb24521deca07fdf929b2b90fcf25b76a073db5f1584563c9aa376bea27fca3"
     },
     "fonts/breeserif-OFL.txt": {
       "bytes": 4409,
@@ -274,25 +279,20 @@
       "gzipBytes": 52771,
       "sha256": "f88e87eb4de2673b38fcb7f468848e25fd6e745163934f5501ca7082831e3752"
     },
-    "theme/sweet-eye.webp": {
-      "bytes": 3854,
-      "gzipBytes": 3877,
-      "sha256": "7cb6455465a591d68e97e427d2bad2fe816d150523821632ddf4f0377a70fc6f"
-    },
     "theme/winter-gumdrop-1x.png": {
-      "bytes": 29247,
-      "gzipBytes": 29059,
-      "sha256": "bd41c261c2348c21f8bc3c86fe361f0dd4d4e389aaad6e1f1d1f10af4c155994"
+      "bytes": 29387,
+      "gzipBytes": 29200,
+      "sha256": "19ccba41ec523e4d0624e086240ba16ab9636ac9d10f9c35e524b2175da00b60"
     },
     "theme/winter-gumdrop-2x.png": {
-      "bytes": 113653,
-      "gzipBytes": 112842,
-      "sha256": "da0f16344f32252a9bdd7d8ffe5b1a96dbfb7e64c38753123480bf04c67a987c"
+      "bytes": 114027,
+      "gzipBytes": 113237,
+      "sha256": "aa1219554a9bf8b9782c8429ca3f632240665a7f8e651478e379cb4d4fa9b354"
     },
     "theme/winter-gumdrop-4x.png": {
-      "bytes": 364911,
-      "gzipBytes": 363629,
-      "sha256": "9f84a71b30c7e595dd1224d11dbfc472cb63ea7dd7ede8f9d5d711fb978349c8"
+      "bytes": 366046,
+      "gzipBytes": 364794,
+      "sha256": "666eae5fd2a987fd6765e84ae5dc17791cf08009cc03b76454011849fb8d8673"
     },
     "theme/winter-gumdrop-panel.webp": {
       "bytes": 38748,
@@ -310,19 +310,19 @@
       "sha256": "20bcc65e8e63e358bd18b1ba8482dfa884e5a8992a832ba2aac2d118b1ce47aa"
     },
     "theme/candy-apple-1x.png": {
-      "bytes": 17631,
-      "gzipBytes": 17594,
-      "sha256": "02bd8f298375f82a06175939865b4f470524313e009374708d1800047980dce3"
+      "bytes": 17772,
+      "gzipBytes": 17737,
+      "sha256": "48645ca6907d28f66a3cf6a30c33424418a620f00071a0689ac23e9824caa66e"
     },
     "theme/candy-apple-2x.png": {
-      "bytes": 60349,
-      "gzipBytes": 59928,
-      "sha256": "ba404c8a38c4ebf87136e180ac5126b520ea1b44fc62e18dceb63c5e7b2a190c"
+      "bytes": 60727,
+      "gzipBytes": 60292,
+      "sha256": "fb431852c8067c516afd556f9015bae0df3a11679c71893e2bbc8fec9f18334f"
     },
     "theme/candy-apple-4x.png": {
-      "bytes": 176054,
-      "gzipBytes": 174250,
-      "sha256": "421a125d3916c01084699c516a491e0f522e47a56abf9e51ca1ac1f3673b2763"
+      "bytes": 176941,
+      "gzipBytes": 175099,
+      "sha256": "d65c6dd365293743ee273868491739d616e8bc638e01c7534165366bb765f8af"
     },
     "theme/candy-apple-panel.webp": {
       "bytes": 29462,
@@ -355,9 +355,9 @@
       "sha256": "336f035f6e08bf16f48ce363dfd5302352d67906743c7dce00cfc63394c9aeea"
     },
     "cottage.wasm": {
-      "bytes": 1063770,
-      "gzipBytes": 462329,
-      "sha256": "29b779101deccd0d2cf2f6fd0b599fe4974e66334724d80f7f9a3deb789c530c"
+      "bytes": 1062976,
+      "gzipBytes": 462585,
+      "sha256": "04ac8303130c57d758598ffb21e7d60b65361c26ca7acef4b550b9e318ae64eb"
     },
     "poster.webp": {
       "bytes": 8864,
@@ -435,7 +435,7 @@
       "sha256": "1231e98935c1461e6af66b42595eaaa9c7bf3b69245ca608f80a94c009956a4c"
     }
   },
-  "runtime": "v1.0.0-653d640207bad217",
-  "packageSha256": "653d640207bad21755cbc4f8f0dd0627f0a61f817bb0ebd4cc13f86ee5abbd88",
-  "landingSha256": "d8dfe8240a6e69fdb3ed474941f299efd18906b34e6c324ed955e656726cfc81"
+  "runtime": "v1.0.0-446fb36c32cd4b6f",
+  "packageSha256": "446fb36c32cd4b6f879d765baa7e5cdbcb89316cf896d9330eae84c488ab52f2",
+  "landingSha256": "174b5b3412fb2273ba4b95f717d3defeb58f9d4ce904c7bf2633183bd9e31e90"
 }
