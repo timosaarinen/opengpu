@@ -6,7 +6,7 @@
   "variant": "web-free",
   "status": "early-access",
   "stores": [],
-  "app": "26cdeb261f651396eae20259a0258ff75f2fe2ad",
+  "app": "97b0f35a85521ccbdfdbb5a7ba4782ec14fbc633",
   "fgpu": "038a7e0c22354d9f1e3f8d11832cd9d97586c3a9",
   "scenes": [
     {
@@ -90,7 +90,10 @@
     "Ca",
     "Da",
     "Ea",
-    "Fa"
+    "Fa",
+    "Ga",
+    "Ha",
+    "Ia"
   ],
   "previewEntrypoints": [
     "_snowman_web_appearance",
@@ -117,12 +120,14 @@
     "_snowman_web_editor_init",
     "_snowman_web_field",
     "_snowman_web_finish_trace",
+    "_snowman_web_forest_aperture",
     "_snowman_web_forest_band",
     "_snowman_web_forest_decorations",
     "_snowman_web_greeting_font",
     "_snowman_web_init",
     "_snowman_web_load_typeface",
     "_snowman_web_needs_card_font",
+    "_snowman_web_next_samples",
     "_snowman_web_open_forest",
     "_snowman_web_orbit",
     "_snowman_web_pointer",
@@ -142,6 +147,7 @@
     "_snowman_web_set_appearance",
     "_snowman_web_set_theme",
     "_snowman_web_set_typeface",
+    "_snowman_web_settled_extent",
     "_snowman_web_sheet_box",
     "_snowman_web_text_error",
     "_snowman_web_text_input",
@@ -159,24 +165,24 @@
   ],
   "files": {
     "main.mjs": {
-      "bytes": 30128,
-      "gzipBytes": 11409,
-      "sha256": "c1a836615e6fb157b9090f2b7b6e34365bb9e412f1c37618953aa5a30d060aac"
+      "bytes": 30176,
+      "gzipBytes": 11419,
+      "sha256": "d13ef8c495b8f3eaf646cb8e4887a9f637d19e0006967f5ba3d508c982559c20"
     },
     "cottage-worker.mjs": {
-      "bytes": 16939,
-      "gzipBytes": 6870,
-      "sha256": "cba7b2148c3f2140c4975a4ae3c859f2787f5bda6ef67bcb2026c6c2e82af455"
+      "bytes": 17961,
+      "gzipBytes": 7320,
+      "sha256": "3c058cc3f93e93780d21da946b7c44bf4b940ebeffdb67aa92de75c6a48fa657"
     },
     "trace-worker.mjs": {
-      "bytes": 2479,
-      "gzipBytes": 1209,
-      "sha256": "6521d398424983647c650f8ac86016a41bc124d18d33d515b021f85fdbf66d88"
+      "bytes": 2492,
+      "gzipBytes": 1220,
+      "sha256": "60edfa82b7c16b25df397120cc256ab2bf75de647bd14adfb9ec053f52d5bd5e"
     },
     "cottage.mjs": {
-      "bytes": 43291,
-      "gzipBytes": 15223,
-      "sha256": "72d53eb6b94d92dd85f6aca7dce65e6d46e6c519b39ac41c1768a17de8826a9f"
+      "bytes": 43405,
+      "gzipBytes": 15266,
+      "sha256": "c4940c594fc5b1d522c97f2f8dda433e9f1ed6047f0ba32d776a0c2b5d72209a"
     },
     "style.css": {
       "bytes": 8233,
@@ -349,9 +355,9 @@
       "sha256": "336f035f6e08bf16f48ce363dfd5302352d67906743c7dce00cfc63394c9aeea"
     },
     "cottage.wasm": {
-      "bytes": 1063413,
-      "gzipBytes": 462386,
-      "sha256": "3a135035dda0f255ff173af4067cdb7d4a07991f01538cd1edbd1d3c85168774"
+      "bytes": 1063770,
+      "gzipBytes": 462329,
+      "sha256": "29b779101deccd0d2cf2f6fd0b599fe4974e66334724d80f7f9a3deb789c530c"
     },
     "poster.webp": {
       "bytes": 8864,
@@ -429,7 +435,7 @@
       "sha256": "1231e98935c1461e6af66b42595eaaa9c7bf3b69245ca608f80a94c009956a4c"
     }
   },
-  "runtime": "v1.0.0-9074971d66e3d126",
-  "packageSha256": "9074971d66e3d126ba565f08592003cc5c4db6674ef83e634988259a98a6f113",
-  "landingSha256": "d0cc64396e2e06ee51e409276877481c1f02a978cd48e9ebc37dbff208d54dcd"
+  "runtime": "v1.0.0-653d640207bad217",
+  "packageSha256": "653d640207bad21755cbc4f8f0dd0627f0a61f817bb0ebd4cc13f86ee5abbd88",
+  "landingSha256": "d8dfe8240a6e69fdb3ed474941f299efd18906b34e6c324ed955e656726cfc81"
 }
