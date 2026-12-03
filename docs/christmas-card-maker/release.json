@@ -1,13 +1,13 @@
 {
   "version": "1.0.0",
-  "buildNumber": "29",
+  "buildNumber": "30",
   "product": "3D Christmas Card Maker 2026",
   "publisher": "Timo Saarinen",
   "variant": "web-free",
   "status": "early-access",
   "stores": [],
-  "app": "e023b8e52005d4dde95e07c48344b49302099a2a",
-  "fgpu": "038a7e0c22354d9f1e3f8d11832cd9d97586c3a9",
+  "app": "e9ea54498f17635c09b6e9043ec4697f3c964f07",
+  "fgpu": "0df231b039c6b873ff661be0bbbeefd275095d44",
   "scenes": [
     {
       "id": 0,
@@ -93,7 +93,11 @@
     "Fa",
     "Ga",
     "Ha",
-    "Ia"
+    "Ia",
+    "Ja",
+    "Ka",
+    "La",
+    "Ma"
   ],
   "previewEntrypoints": [
     "_snowman_web_appearance",
@@ -119,6 +123,9 @@
     "_snowman_web_editor_action",
     "_snowman_web_editor_init",
     "_snowman_web_field",
+    "_snowman_web_finish_begin",
+    "_snowman_web_finish_end",
+    "_snowman_web_finish_rows",
     "_snowman_web_finish_trace",
     "_snowman_web_forest_aperture",
     "_snowman_web_forest_band",
@@ -145,6 +152,7 @@
     "_snowman_web_scene_snow",
     "_snowman_web_scene_write",
     "_snowman_web_set_appearance",
+    "_snowman_web_set_renderer",
     "_snowman_web_set_theme",
     "_snowman_web_set_typeface",
     "_snowman_web_settled_extent",
@@ -165,34 +173,34 @@
   ],
   "files": {
     "main.mjs": {
-      "bytes": 30135,
-      "gzipBytes": 11396,
-      "sha256": "eb0a5849e632526365ccd9ec9fa80efce1bb40c34afb6045ffa1eb0193cdcc73"
+      "bytes": 499180,
+      "gzipBytes": 64713,
+      "sha256": "94db43d605a2ac4929fec9a61c0e1d5902bf1b6ec3162e7486983190369d5a07"
     },
     "cottage-worker.mjs": {
-      "bytes": 18198,
-      "gzipBytes": 7472,
-      "sha256": "fc991e5474307fae01dfe4b2ffceea5f2654abf134cd183f63d81d585b808102"
+      "bytes": 20400,
+      "gzipBytes": 8416,
+      "sha256": "26975b5035a5a8f5ff9dfe03fcc365f3700ba30dca92853fd16a558d8815ec88"
     },
     "trace-worker.mjs": {
-      "bytes": 2492,
-      "gzipBytes": 1220,
-      "sha256": "60edfa82b7c16b25df397120cc256ab2bf75de647bd14adfb9ec053f52d5bd5e"
+      "bytes": 2505,
+      "gzipBytes": 1231,
+      "sha256": "b28acbba96f0dba4617b7be8483eb99766f02d9d9868d7e381ab2c27f2029982"
     },
     "cottage.mjs": {
-      "bytes": 43405,
-      "gzipBytes": 15266,
-      "sha256": "c4940c594fc5b1d522c97f2f8dda433e9f1ed6047f0ba32d776a0c2b5d72209a"
+      "bytes": 43546,
+      "gzipBytes": 15304,
+      "sha256": "dbc7f3bb62766fcee3ba0a744d15788923c11afbe316b921e4639c5debba04a1"
     },
     "style.css": {
-      "bytes": 6517,
-      "gzipBytes": 2322,
-      "sha256": "7a6d83872a7948ce578603bb2532f58087207cde1ef6047b5176a9986ddb6fe3"
+      "bytes": 7036,
+      "gzipBytes": 2451,
+      "sha256": "8b161b8ac0ef6d1ce692240ac4dde2945a3cc62f93c5c2a2dea6be564eb4ffe3"
     },
     "editor.html": {
-      "bytes": 1779,
-      "gzipBytes": 910,
-      "sha256": "80bf424364fd6824bd92032c08da61537f7cb9852e3926e0518a3bef6c60ebd2"
+      "bytes": 1715,
+      "gzipBytes": 868,
+      "sha256": "7d59e7211dd2e5722323e3d8105a9ef168622f4c2e54a36841ca92b7d4e6989d"
     },
     "privacy.html": {
       "bytes": 1087,
@@ -355,19 +363,9 @@
       "sha256": "336f035f6e08bf16f48ce363dfd5302352d67906743c7dce00cfc63394c9aeea"
     },
     "cottage.wasm": {
-      "bytes": 1062976,
-      "gzipBytes": 462585,
-      "sha256": "04ac8303130c57d758598ffb21e7d60b65361c26ca7acef4b550b9e318ae64eb"
-    },
-    "poster.webp": {
-      "bytes": 8864,
-      "gzipBytes": 8887,
-      "sha256": "916ef552e590bcde46828aae7c7a857f86ba183af2c3cb6dae03691c9395ec98"
-    },
-    "poster-portrait.webp": {
-      "bytes": 5456,
-      "gzipBytes": 5479,
-      "sha256": "09b98629b6aa74f693e7c2573918ebc1ead6cb45221c90782512138fb91a4717"
+      "bytes": 1070067,
+      "gzipBytes": 465682,
+      "sha256": "234b1fef6342e1d8b7ff7d3e7b62acb94fe912f8291c89a72002e636e5f61536"
     },
     "cover.webp": {
       "bytes": 29788,
@@ -435,7 +433,7 @@
       "sha256": "1231e98935c1461e6af66b42595eaaa9c7bf3b69245ca608f80a94c009956a4c"
     }
   },
-  "runtime": "v1.0.0-e5eaf3e8578fb954",
-  "packageSha256": "e5eaf3e8578fb954131b4072f36a0598292bbba0df1b0db549d80911a9519822",
-  "landingSha256": "c42e7ec8e983fa902cb7849a5ff1e270335a4f5a639f464cd33f19cd06a9df5d"
+  "runtime": "v1.0.0-33adaa0a3a3ed86d",
+  "packageSha256": "33adaa0a3a3ed86dd85deed0e14c6a1828f73e26fc12cd906f42f1bf439b8f8b",
+  "landingSha256": "4a313f6a8115b6f2fad837eed87039875fe01e480b1c15eb09f16fcfe0067ba1"
 }

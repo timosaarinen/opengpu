@@ -1,0 +1,88 @@
+@font-face {
+  font-family: "Bree Serif";
+  src: url("./fonts/BreeSerif-Regular.woff") format("woff");
+  font-display: swap;
+}
+[data-ui-typeface="BreeSerif-Regular"] body,
+[data-ui-typeface="BreeSerif-Regular"] .controls > input {
+  font-family: "Bree Serif", sans-serif;
+  font-synthesis: none;
+}
+
+@font-face {
+  font-family: "Neuton";
+  src: url("./fonts/Neuton-Bold.woff") format("woff");
+  font-display: swap;
+}
+[data-ui-typeface="Neuton-Bold"] body,
+[data-ui-typeface="Neuton-Bold"] .controls > input {
+  font-family: "Neuton", sans-serif;
+  font-synthesis: none;
+}
+
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("./fonts/BarlowSemiCondensed-SemiBold.woff") format("woff");
+  font-display: swap;
+}
+[data-ui-typeface="BarlowSemiCondensed-SemiBold"] body,
+[data-ui-typeface="BarlowSemiCondensed-SemiBold"] .controls > input {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-synthesis: none;
+}
+
+[data-ui-theme="winter-gumdrop"] {
+  --candy-panel: url("./theme/winter-gumdrop-panel.webp");
+  --candy-action: url("./theme/winter-gumdrop-action.webp");
+  /* A framed sheet: wavy piping repeats along every side. */
+  --candy-panel-slice: 48 76;
+  --candy-panel-repeat: round;
+}
+[data-ui-theme="candy-apple"] {
+  --candy-panel: url("./theme/candy-apple-panel.webp");
+  --candy-action: url("./theme/candy-apple-action.webp");
+  --candy-panel-slice: 20 52 20 24;
+  --candy-panel-repeat: stretch;
+}
+:is([data-ui-theme="winter-gumdrop"], [data-ui-theme="candy-apple"]) [data-editor-chrome] {
+  background: transparent;
+  color: #382412;
+  pointer-events: none;
+}
+:is([data-ui-theme="winter-gumdrop"], [data-ui-theme="candy-apple"]) [data-editor-chrome] :is(a,button,details,label,select) {
+  pointer-events: auto;
+}
+:is([data-ui-theme="winter-gumdrop"], [data-ui-theme="candy-apple"]) :is(.editor-title, footer > [role=status]) {
+  width: fit-content;
+  max-width: 100%;
+  border: solid transparent;
+  border-width: 9px 17px;
+  border-image: var(--candy-panel) var(--candy-panel-slice) fill / 12px 19px var(--candy-panel-repeat);
+  padding: 0 .25em;
+  color: #382412;
+}
+:is([data-ui-theme="winter-gumdrop"], [data-ui-theme="candy-apple"]) .editor-title {
+  max-width: calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right) - 1rem);
+  background: transparent;
+}
+:is([data-ui-theme="winter-gumdrop"], [data-ui-theme="candy-apple"]) dialog {
+  color-scheme: light;
+  color: #382412;
+  background: transparent;
+  /* The same frame as the editor's sheets: 24 x 38 pt corners, copy inside the piping. */
+  border: solid transparent;
+  border-width: 24px 20px 20px;
+  border-image: var(--candy-panel) var(--candy-panel-slice) fill / 24px 38px var(--candy-panel-repeat);
+  padding: .5rem 1rem 1rem;
+}
+:is([data-ui-theme="winter-gumdrop"], [data-ui-theme="candy-apple"]) dialog p { font-family: Lato, system-ui, sans-serif; }
+:is([data-ui-theme="winter-gumdrop"], [data-ui-theme="candy-apple"]) dialog .availability { color: #6b4a2f; }
+:is([data-ui-theme="winter-gumdrop"], [data-ui-theme="candy-apple"]) dialog .primary {
+  background: transparent;
+  border: solid transparent;
+  border-width: 6px 15px;
+  border-image: var(--candy-action) 0 48 fill / 0 16px stretch;
+  color: #fff5d5;
+  min-height: 3rem;
+  text-shadow: 0 1px 2px #4e0e0e;
+}
