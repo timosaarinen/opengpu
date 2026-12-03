@@ -6,7 +6,7 @@
   "variant": "web-free",
   "status": "early-access",
   "stores": [],
-  "app": "e9ea54498f17635c09b6e9043ec4697f3c964f07",
+  "app": "5874e224c89971f9bbf863d486d9c1b22ae8ace7",
   "fgpu": "0df231b039c6b873ff661be0bbbeefd275095d44",
   "scenes": [
     {
@@ -97,9 +97,13 @@
     "Ja",
     "Ka",
     "La",
-    "Ma"
+    "Ma",
+    "Na",
+    "Oa",
+    "Pa"
   ],
   "previewEntrypoints": [
+    "_snowman_web_accumulation_camera",
     "_snowman_web_appearance",
     "_snowman_web_atlas",
     "_snowman_web_atlas_height",
@@ -143,6 +147,7 @@
     "_snowman_web_preview_short",
     "_snowman_web_quad_count",
     "_snowman_web_quads",
+    "_snowman_web_record_accumulation",
     "_snowman_web_revision",
     "_snowman_web_scene",
     "_snowman_web_scene_base",
@@ -160,6 +165,7 @@
     "_snowman_web_text_error",
     "_snowman_web_text_input",
     "_snowman_web_theme_row",
+    "_snowman_web_trace_cell",
     "_snowman_web_trace_film",
     "_snowman_web_trace_film_size",
     "_snowman_web_trace_rows",
@@ -173,24 +179,24 @@
   ],
   "files": {
     "main.mjs": {
-      "bytes": 499180,
-      "gzipBytes": 64713,
-      "sha256": "94db43d605a2ac4929fec9a61c0e1d5902bf1b6ec3162e7486983190369d5a07"
+      "bytes": 512746,
+      "gzipBytes": 68902,
+      "sha256": "29817e84936a246f15abb21ad9a2efc7e442f9423f9a62375740a1d6175317a2"
     },
     "cottage-worker.mjs": {
-      "bytes": 20400,
-      "gzipBytes": 8416,
-      "sha256": "26975b5035a5a8f5ff9dfe03fcc365f3700ba30dca92853fd16a558d8815ec88"
+      "bytes": 23734,
+      "gzipBytes": 9618,
+      "sha256": "851560188bf003b25cfdbaca9d2cf68c27526dfe12f2f311064c3ae7f75bb0bd"
     },
     "trace-worker.mjs": {
-      "bytes": 2505,
-      "gzipBytes": 1231,
-      "sha256": "b28acbba96f0dba4617b7be8483eb99766f02d9d9868d7e381ab2c27f2029982"
+      "bytes": 2853,
+      "gzipBytes": 1340,
+      "sha256": "4f178d69708fc87a1b62f74f138fa6cfcccb5b59f80b88ee7c7c6f9fc5c9dc18"
     },
     "cottage.mjs": {
-      "bytes": 43546,
-      "gzipBytes": 15304,
-      "sha256": "dbc7f3bb62766fcee3ba0a744d15788923c11afbe316b921e4639c5debba04a1"
+      "bytes": 43666,
+      "gzipBytes": 15344,
+      "sha256": "5afb02e4b22be0ecca36efef22c5627a4236fc952d0a19c6464b6edec3b1383a"
     },
     "style.css": {
       "bytes": 7036,
@@ -363,9 +369,9 @@
       "sha256": "336f035f6e08bf16f48ce363dfd5302352d67906743c7dce00cfc63394c9aeea"
     },
     "cottage.wasm": {
-      "bytes": 1070067,
-      "gzipBytes": 465682,
-      "sha256": "234b1fef6342e1d8b7ff7d3e7b62acb94fe912f8291c89a72002e636e5f61536"
+      "bytes": 1072413,
+      "gzipBytes": 467022,
+      "sha256": "38ddeb98f31d0c22ff1d4a867354a400abbb1215735776c9286330e18ec675f5"
     },
     "cover.webp": {
       "bytes": 29788,
@@ -433,7 +439,7 @@
       "sha256": "1231e98935c1461e6af66b42595eaaa9c7bf3b69245ca608f80a94c009956a4c"
     }
   },
-  "runtime": "v1.0.0-33adaa0a3a3ed86d",
-  "packageSha256": "33adaa0a3a3ed86dd85deed0e14c6a1828f73e26fc12cd906f42f1bf439b8f8b",
-  "landingSha256": "4a313f6a8115b6f2fad837eed87039875fe01e480b1c15eb09f16fcfe0067ba1"
+  "runtime": "v1.0.0-79a8d4e4989c0fb5",
+  "packageSha256": "79a8d4e4989c0fb5d33b3658047db0fcc1e20b327af59006f1504f88060da177",
+  "landingSha256": "5a4ccef17d34dfad739226a1a8f50462d66566432ca6eea540729611964de9ff"
 }
