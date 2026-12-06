@@ -1,13 +1,18 @@
 {
   "version": "1.0.0",
-  "buildNumber": "30",
+  "buildNumber": "33",
   "product": "3D Christmas Card Maker 2026",
   "publisher": "Timo Saarinen",
   "variant": "web-free",
-  "status": "early-access",
-  "stores": [],
-  "app": "5874e224c89971f9bbf863d486d9c1b22ae8ace7",
-  "fgpu": "0df231b039c6b873ff661be0bbbeefd275095d44",
+  "status": "released",
+  "stores": [
+    {
+      "name": "Get the full version",
+      "url": "https://tsaari42.itch.io/3d-christmas-card-maker-2026"
+    }
+  ],
+  "app": "7979bbe8b8346b684afecd46350a43fb3c891520",
+  "fgpu": "0f1ede23d29334ec8781ad1350640d5fe585f4bc",
   "scenes": [
     {
       "id": 0,
@@ -20,6 +25,7 @@
   ],
   "deferred": [
     "forest/forest_ground.pack",
+    "forest/rocks.pack.gz",
     "fonts/GreatVibes-Regular.mtsdf.json",
     "fonts/GreatVibes-Regular.mtsdf.png"
   ],
@@ -100,7 +106,31 @@
     "Ma",
     "Na",
     "Oa",
-    "Pa"
+    "Pa",
+    "Qa",
+    "Ra",
+    "Sa",
+    "Ta",
+    "Ua",
+    "Va",
+    "Wa",
+    "Xa",
+    "Ya",
+    "Za",
+    "_a",
+    "$a",
+    "ab",
+    "bb",
+    "cb",
+    "db",
+    "eb",
+    "fb",
+    "gb",
+    "hb",
+    "ib",
+    "jb",
+    "kb",
+    "lb"
   ],
   "previewEntrypoints": [
     "_snowman_web_accumulation_camera",
@@ -109,12 +139,30 @@
     "_snowman_web_atlas_height",
     "_snowman_web_atlas_used_rows",
     "_snowman_web_atlas_width",
+    "_snowman_web_camera",
+    "_snowman_web_camera_bindings",
+    "_snowman_web_camera_dirty",
+    "_snowman_web_camera_draft",
+    "_snowman_web_camera_draft_count",
+    "_snowman_web_camera_focus",
+    "_snowman_web_camera_interacting",
+    "_snowman_web_camera_joystick",
+    "_snowman_web_camera_key",
+    "_snowman_web_camera_menu",
+    "_snowman_web_camera_menu_key",
+    "_snowman_web_camera_mode",
+    "_snowman_web_camera_pick_request",
+    "_snowman_web_camera_pick_result",
+    "_snowman_web_camera_presented",
+    "_snowman_web_camera_restore",
+    "_snowman_web_camera_tick",
     "_snowman_web_card_font",
     "_snowman_web_control_box",
     "_snowman_web_control_count",
     "_snowman_web_control_label",
     "_snowman_web_control_state",
     "_snowman_web_control_visual",
+    "_snowman_web_cottage_campfire",
     "_snowman_web_daylight",
     "_snowman_web_dispose",
     "_snowman_web_draft",
@@ -131,16 +179,20 @@
     "_snowman_web_finish_end",
     "_snowman_web_finish_rows",
     "_snowman_web_finish_trace",
+    "_snowman_web_focus_open",
+    "_snowman_web_focus_slider",
     "_snowman_web_forest_aperture",
     "_snowman_web_forest_band",
     "_snowman_web_forest_decorations",
+    "_snowman_web_forest_pick",
     "_snowman_web_greeting_font",
     "_snowman_web_init",
     "_snowman_web_load_typeface",
     "_snowman_web_needs_card_font",
     "_snowman_web_next_samples",
+    "_snowman_web_numeric_field",
     "_snowman_web_open_forest",
-    "_snowman_web_orbit",
+    "_snowman_web_open_rocks",
     "_snowman_web_pointer",
     "_snowman_web_preview_film",
     "_snowman_web_preview_long",
@@ -157,6 +209,7 @@
     "_snowman_web_scene_snow",
     "_snowman_web_scene_write",
     "_snowman_web_set_appearance",
+    "_snowman_web_set_focus_position",
     "_snowman_web_set_renderer",
     "_snowman_web_set_theme",
     "_snowman_web_set_typeface",
@@ -175,48 +228,49 @@
     "_snowman_web_tracks_size",
     "_snowman_web_typeface",
     "_snowman_web_typeface_asset",
-    "_snowman_web_uncached_scene"
+    "_snowman_web_uncached_scene",
+    "_snowman_web_upgrade_offer"
   ],
   "files": {
     "main.mjs": {
-      "bytes": 512746,
-      "gzipBytes": 68902,
-      "sha256": "29817e84936a246f15abb21ad9a2efc7e442f9423f9a62375740a1d6175317a2"
+      "bytes": 528586,
+      "gzipBytes": 74363,
+      "sha256": "26a67de0b30c405f87d6462d8d6d863c91f28ae77a70eccf76ace74288a6ab7b"
     },
     "cottage-worker.mjs": {
-      "bytes": 23734,
-      "gzipBytes": 9618,
-      "sha256": "851560188bf003b25cfdbaca9d2cf68c27526dfe12f2f311064c3ae7f75bb0bd"
+      "bytes": 28773,
+      "gzipBytes": 11411,
+      "sha256": "c29f54f42c3f98d49e80076505f00eff4030b8ce3d9307adca4cd4a219efa6de"
     },
     "trace-worker.mjs": {
-      "bytes": 2853,
-      "gzipBytes": 1340,
-      "sha256": "4f178d69708fc87a1b62f74f138fa6cfcccb5b59f80b88ee7c7c6f9fc5c9dc18"
+      "bytes": 3648,
+      "gzipBytes": 1705,
+      "sha256": "b804cdfe712dc8572f1902e7b1d08dd6d0495f2bd38de5537e60975e2f021c7e"
     },
     "cottage.mjs": {
-      "bytes": 43666,
-      "gzipBytes": 15344,
-      "sha256": "5afb02e4b22be0ecca36efef22c5627a4236fc952d0a19c6464b6edec3b1383a"
+      "bytes": 44573,
+      "gzipBytes": 15630,
+      "sha256": "7df8434b0d14087bb6aefca2ea4a4fefa901f42c6babbe4b67fcee17b19cfc19"
     },
     "style.css": {
-      "bytes": 7036,
-      "gzipBytes": 2451,
-      "sha256": "8b161b8ac0ef6d1ce692240ac4dde2945a3cc62f93c5c2a2dea6be564eb4ffe3"
+      "bytes": 8547,
+      "gzipBytes": 2812,
+      "sha256": "27d74f5357460735fa5fb8b811b99f15e587bcc046910fefc113c4af37280c5d"
     },
     "editor.html": {
-      "bytes": 1715,
-      "gzipBytes": 868,
-      "sha256": "7d59e7211dd2e5722323e3d8105a9ef168622f4c2e54a36841ca92b7d4e6989d"
+      "bytes": 1896,
+      "gzipBytes": 947,
+      "sha256": "8f0e9afb91fa4cb3f97820c33ddd34a2a8b8633c8eefa8178f86df58c0ffd6a5"
     },
     "privacy.html": {
-      "bytes": 1087,
-      "gzipBytes": 617,
-      "sha256": "9a22a439cc2f35e24189f7e7dcbeb18367087de0c405de15f9c3566a8896cb5f"
+      "bytes": 1452,
+      "gzipBytes": 776,
+      "sha256": "368469b33eaf58ca13a5f868d687f06e5b996d8bd39fd182b758c846b9f3a18c"
     },
     "support.html": {
-      "bytes": 930,
-      "gzipBytes": 555,
-      "sha256": "d7e43c75362dc06820316f9530636641bd1076b7b88a716e294fbefc4b63057b"
+      "bytes": 1020,
+      "gzipBytes": 591,
+      "sha256": "6d907eab45f1607dad4a2bc1c7b27f5e563bbe1768c31014ed5c0127775dcb38"
     },
     "credits.html": {
       "bytes": 1671,
@@ -369,9 +423,9 @@
       "sha256": "336f035f6e08bf16f48ce363dfd5302352d67906743c7dce00cfc63394c9aeea"
     },
     "cottage.wasm": {
-      "bytes": 1072413,
-      "gzipBytes": 467022,
-      "sha256": "38ddeb98f31d0c22ff1d4a867354a400abbb1215735776c9286330e18ec675f5"
+      "bytes": 1431177,
+      "gzipBytes": 610744,
+      "sha256": "2708fd1ee1997ee24970e1278781fc5fa873d69f41b3c9e592901ed170c5e008"
     },
     "cover.webp": {
       "bytes": 29788,
@@ -397,6 +451,11 @@
       "bytes": 10562617,
       "gzipBytes": 10563115,
       "sha256": "1a41c31b425f4a35f52d90287c029d568640105f1325329693187d739cb6b68b"
+    },
+    "forest/rocks.pack.gz": {
+      "bytes": 5894800,
+      "gzipBytes": 5887455,
+      "sha256": "33a427367d0595999bb32904014fa3efb20887c56968e986b7fbe4c3a5a16fef"
     },
     "fonts/Lato-Regular.mtsdf.json": {
       "bytes": 487796,
@@ -439,7 +498,7 @@
       "sha256": "1231e98935c1461e6af66b42595eaaa9c7bf3b69245ca608f80a94c009956a4c"
     }
   },
-  "runtime": "v1.0.0-79a8d4e4989c0fb5",
-  "packageSha256": "79a8d4e4989c0fb5d33b3658047db0fcc1e20b327af59006f1504f88060da177",
-  "landingSha256": "5a4ccef17d34dfad739226a1a8f50462d66566432ca6eea540729611964de9ff"
+  "runtime": "v1.0.0-ee7f01bacee2e46c",
+  "packageSha256": "ee7f01bacee2e46c55e2b3e9fef1dbfffe6042fc64c30505f9cd37e8bd49a990",
+  "landingSha256": "7fb901601ee2178b8a14bd3eb4fd1b3c2c3c02da956df5f4b065c526e8c8917f"
 }
