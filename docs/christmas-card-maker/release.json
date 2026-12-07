@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "buildNumber": "33",
+  "buildNumber": "34",
   "product": "3D Christmas Card Maker 2026",
   "publisher": "Timo Saarinen",
   "variant": "web-free",
@@ -11,7 +11,7 @@
       "url": "https://tsaari42.itch.io/3d-christmas-card-maker-2026"
     }
   ],
-  "app": "7979bbe8b8346b684afecd46350a43fb3c891520",
+  "app": "ac13c67e6b484cd4922e6f718dfde13e6b40db29",
   "fgpu": "0f1ede23d29334ec8781ad1350640d5fe585f4bc",
   "scenes": [
     {
@@ -238,14 +238,14 @@
       "sha256": "26a67de0b30c405f87d6462d8d6d863c91f28ae77a70eccf76ace74288a6ab7b"
     },
     "cottage-worker.mjs": {
-      "bytes": 28773,
-      "gzipBytes": 11411,
-      "sha256": "c29f54f42c3f98d49e80076505f00eff4030b8ce3d9307adca4cd4a219efa6de"
+      "bytes": 28942,
+      "gzipBytes": 11449,
+      "sha256": "1757c068a118c3d058f80636263224e4c3858590af3728b12f5c40ddaf8ec625"
     },
     "trace-worker.mjs": {
-      "bytes": 3648,
-      "gzipBytes": 1705,
-      "sha256": "b804cdfe712dc8572f1902e7b1d08dd6d0495f2bd38de5537e60975e2f021c7e"
+      "bytes": 3815,
+      "gzipBytes": 1760,
+      "sha256": "2502556c089e4a2584c47b229e29826d0f9e39f265302934eafb83ec54b9cd1e"
     },
     "cottage.mjs": {
       "bytes": 44573,
@@ -253,9 +253,9 @@
       "sha256": "7df8434b0d14087bb6aefca2ea4a4fefa901f42c6babbe4b67fcee17b19cfc19"
     },
     "style.css": {
-      "bytes": 8547,
-      "gzipBytes": 2812,
-      "sha256": "27d74f5357460735fa5fb8b811b99f15e587bcc046910fefc113c4af37280c5d"
+      "bytes": 8851,
+      "gzipBytes": 2842,
+      "sha256": "34f9a599e83f36a561fcb506ca70c5da3946aeef9398f59df3deddf08f3dbb47"
     },
     "editor.html": {
       "bytes": 1896,
@@ -283,9 +283,9 @@
       "sha256": "d90141f729d12e03683dd02639621848fe248e189cea3197bcf55f07b4ccd690"
     },
     "typefaces.css": {
-      "bytes": 3269,
-      "gzipBytes": 905,
-      "sha256": "9eb24521deca07fdf929b2b90fcf25b76a073db5f1584563c9aa376bea27fca3"
+      "bytes": 3302,
+      "gzipBytes": 920,
+      "sha256": "bdf1c8bc6208e9df8ab17b14808fe2059774fb99ee4cf8168b36ed948be8d548"
     },
     "fonts/breeserif-OFL.txt": {
       "bytes": 4409,
@@ -424,8 +424,8 @@
     },
     "cottage.wasm": {
       "bytes": 1431177,
-      "gzipBytes": 610744,
-      "sha256": "2708fd1ee1997ee24970e1278781fc5fa873d69f41b3c9e592901ed170c5e008"
+      "gzipBytes": 610748,
+      "sha256": "475b3df13858578ae12007caea5020d9492732441c0ad4a0ef628f96d81a95cc"
     },
     "cover.webp": {
       "bytes": 29788,
@@ -498,7 +498,7 @@
       "sha256": "1231e98935c1461e6af66b42595eaaa9c7bf3b69245ca608f80a94c009956a4c"
     }
   },
-  "runtime": "v1.0.0-ee7f01bacee2e46c",
-  "packageSha256": "ee7f01bacee2e46c55e2b3e9fef1dbfffe6042fc64c30505f9cd37e8bd49a990",
-  "landingSha256": "7fb901601ee2178b8a14bd3eb4fd1b3c2c3c02da956df5f4b065c526e8c8917f"
+  "runtime": "v1.0.0-4d4cc3d348a6e55b",
+  "packageSha256": "4d4cc3d348a6e55bd951be232541d4b8c661ab2b3442780a88df620a3c3abb9a",
+  "landingSha256": "c117c577292defd21fd95679640a2d44e710af2fa06843f45835b7463224136f"
 }
