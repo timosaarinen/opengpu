@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "buildNumber": "35",
+  "buildNumber": "37",
   "product": "3D Christmas Card Maker 2026",
   "publisher": "Timo Saarinen",
   "variant": "web-free",
@@ -24,6 +24,7 @@
   "deferred": [
     "forest/forest_ground.pack",
     "forest/rocks.pack.gz",
+    "forest/hats.pack",
     "fonts/GreatVibes-Regular.mtsdf.json",
     "fonts/GreatVibes-Regular.mtsdf.png"
   ],
@@ -123,7 +124,13 @@
     "db",
     "eb",
     "fb",
-    "gb"
+    "gb",
+    "hb",
+    "ib",
+    "jb",
+    "kb",
+    "lb",
+    "mb"
   ],
   "previewEntrypoints": [
     "_snowman_web_accumulation_camera",
@@ -148,6 +155,7 @@
     "_snowman_web_camera_restore",
     "_snowman_web_camera_tick",
     "_snowman_web_card_font",
+    "_snowman_web_compact_editor",
     "_snowman_web_control_box",
     "_snowman_web_control_count",
     "_snowman_web_control_label",
@@ -175,10 +183,12 @@
     "_snowman_web_init",
     "_snowman_web_load_typeface",
     "_snowman_web_needs_card_font",
+    "_snowman_web_needs_hats",
     "_snowman_web_next_samples",
     "_snowman_web_numeric_field",
     "_snowman_web_open_forest",
     "_snowman_web_open_rocks",
+    "_snowman_web_opening_typeface",
     "_snowman_web_pointer",
     "_snowman_web_preview_film",
     "_snowman_web_preview_long",
@@ -203,6 +213,8 @@
     "_snowman_web_set_typeface",
     "_snowman_web_settled_extent",
     "_snowman_web_sheet_box",
+    "_snowman_web_snapshot",
+    "_snowman_web_snapshot_size",
     "_snowman_web_text_error",
     "_snowman_web_text_input",
     "_snowman_web_theme_row",
@@ -217,38 +229,39 @@
     "_snowman_web_typeface",
     "_snowman_web_typeface_asset",
     "_snowman_web_uncached_scene",
-    "_snowman_web_upgrade_offer"
+    "_snowman_web_upgrade_offer",
+    "_snowman_web_watermark_font"
   ],
   "files": {
     "main.mjs": {
-      "bytes": 529644,
-      "gzipBytes": 75004,
-      "sha256": "5cf214a7c6e50bd198f45a0cb3687bf4722927bbee36cfcc992412ecc40ae3da"
+      "bytes": 534221,
+      "gzipBytes": 76503,
+      "sha256": "80a8d425489fbe3acf935e747ef04a1d344be5340ae22d6090120eb498ce3a15"
     },
     "cottage-worker.mjs": {
-      "bytes": 26394,
-      "gzipBytes": 10475,
-      "sha256": "96ba3886e6271edd3bf6a5167ea6c45d434605adcee15cd0b766407ca3dcf0da"
+      "bytes": 28083,
+      "gzipBytes": 10971,
+      "sha256": "b3607635870b1be9a3808b7e1ef8bd41bc0a38d79bd13a9a24adea1b560442b2"
     },
     "trace-worker.mjs": {
-      "bytes": 3339,
-      "gzipBytes": 1545,
-      "sha256": "d40fb5f890b87dfabf7a760c6714798dfc7fc679e4b4414c66033e876568fa03"
+      "bytes": 3517,
+      "gzipBytes": 1614,
+      "sha256": "a1b0e8765968b38ee8f32d20265904293f552f326b62e114ab76df295470cf58"
     },
     "cottage.mjs": {
-      "bytes": 44366,
-      "gzipBytes": 15526,
-      "sha256": "bc8890215aec92277ee3f4b63caa44c0beefe9d3e01bb272bc19c2573e5a56be"
+      "bytes": 44585,
+      "gzipBytes": 15589,
+      "sha256": "a1b4f47af3e5f95deeff48d865361a3c927d2b28f712456d8e34141921cc8d7a"
     },
     "style.css": {
-      "bytes": 8904,
-      "gzipBytes": 2862,
-      "sha256": "c5016b6a493db5fe114e3d82843622230464cb2dec20b422fd6687aa226b3aad"
+      "bytes": 9178,
+      "gzipBytes": 2936,
+      "sha256": "53dd33fd59aa478fbbe412f65c95e97eb50e6ac5ab7a275fd153d54cc9ccb31a"
     },
     "editor.html": {
       "bytes": 1903,
       "gzipBytes": 965,
-      "sha256": "0e8be3ba6bfc1b23b63d764a10967d16ccdc11ade86f64e58b6064999cc76d21"
+      "sha256": "d4ab5a5780c96b8ad1dffa912bf97bdc1ea4af0d1f940bf3c2070f59508771ea"
     },
     "privacy.html": {
       "bytes": 1427,
@@ -261,9 +274,9 @@
       "sha256": "6d907eab45f1607dad4a2bc1c7b27f5e563bbe1768c31014ed5c0127775dcb38"
     },
     "credits.html": {
-      "bytes": 1671,
-      "gzipBytes": 873,
-      "sha256": "807ad1f0f87e74224cddd196b6e01e816caab30c03f07d2587abba564e268f15"
+      "bytes": 1754,
+      "gzipBytes": 901,
+      "sha256": "adcd0664d41016bf770edc50c8a639c2d653f88a8e334c0a6c470f5863d98ac3"
     },
     "favicon.png": {
       "bytes": 2247,
@@ -411,9 +424,9 @@
       "sha256": "336f035f6e08bf16f48ce363dfd5302352d67906743c7dce00cfc63394c9aeea"
     },
     "cottage.wasm": {
-      "bytes": 1488691,
-      "gzipBytes": 625221,
-      "sha256": "50b721eebb1eb28af475bd4cf8d778d51530e00e75a11a3b65e776e6e41a6433"
+      "bytes": 1518081,
+      "gzipBytes": 636516,
+      "sha256": "3c1b13279657f92ea27669f9e7e3976e3fb86eb90f3cc652605c112395309923"
     },
     "cover.webp": {
       "bytes": 29788,
@@ -444,6 +457,11 @@
       "bytes": 5794741,
       "gzipBytes": 5786390,
       "sha256": "d8f6a04415c5479257a7dd0357dc723f585b833f34939b807c433effc890a588"
+    },
+    "forest/hats.pack": {
+      "bytes": 4311446,
+      "gzipBytes": 4099169,
+      "sha256": "cfad9ddefb38aff9d9f50dc9a727ce45691ec32d95d0e8c644fdbd037836a855"
     },
     "fonts/Lato-Regular.mtsdf.json": {
       "bytes": 487796,
@@ -480,13 +498,38 @@
       "gzipBytes": 1963,
       "sha256": "61093a21f5e63dedf54222b3c09997e54c0fe43e3851d21386e02ddcbc246d49"
     },
+    "fonts/Opening-Text.woff": {
+      "bytes": 25112,
+      "gzipBytes": 13053,
+      "sha256": "f78b9d46b6ade989c2f95c35d5ee8772e53c75b23b33b97aa43c7ae9324786a7"
+    },
+    "fonts/Opening-Controls.mtsdf.json": {
+      "bytes": 10608,
+      "gzipBytes": 1492,
+      "sha256": "cc1f578a34ee6614d156f0aa8140c4c18947c98d94675373e4bd1451d231d394"
+    },
+    "fonts/Opening-Controls.mtsdf.png": {
+      "bytes": 40316,
+      "gzipBytes": 39042,
+      "sha256": "040045f28a96b675642256475445b1a6ca2f0969a7d2137acc8da590df36f753"
+    },
+    "fonts/Watermark.mtsdf.json": {
+      "bytes": 16239,
+      "gzipBytes": 2040,
+      "sha256": "13c91392bd32d8c27ed25b89a8d48595b8b48286d1355d96a2f58a77d78ffc23"
+    },
+    "fonts/Watermark.mtsdf.png": {
+      "bytes": 44149,
+      "gzipBytes": 41153,
+      "sha256": "f8899e54382c3d4ffe3dc53b869dc0d2f6da379d1215b3cab2e7a1b795da45bf"
+    },
     "notices.txt": {
       "bytes": 13336,
       "gzipBytes": 4349,
       "sha256": "1231e98935c1461e6af66b42595eaaa9c7bf3b69245ca608f80a94c009956a4c"
     }
   },
-  "runtime": "v1.0.0-d4b64906867a589c",
-  "packageSha256": "d4b64906867a589c40d55d5f63d6997db79b4586053d88fb1e0779b819ef585e",
-  "landingSha256": "bdb29bad92e895b1d1e3a4675a95118cfea0f47a52a133b73545a564918b305d"
+  "runtime": "v1.0.0-9e92c0ab9fd24219",
+  "packageSha256": "9e92c0ab9fd242194ac18f3fa97cdfb3affec7f745c74d5d75fc8d61dc871509",
+  "landingSha256": "aed948bf488b3bd4bf3ba9c99a6290176dcf8cbb3c5da12c971b1ed6c80bf53c"
 }
