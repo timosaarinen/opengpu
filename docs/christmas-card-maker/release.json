@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "buildNumber": "37",
+  "version": "1.1.0",
+  "buildNumber": "38",
   "product": "3D Christmas Card Maker 2026",
   "publisher": "Timo Saarinen",
   "variant": "web-free",
@@ -426,7 +426,7 @@
     "cottage.wasm": {
       "bytes": 1518081,
       "gzipBytes": 636516,
-      "sha256": "3c1b13279657f92ea27669f9e7e3976e3fb86eb90f3cc652605c112395309923"
+      "sha256": "022b9e15098d2263fea90e1690c25b9e36af16334da97b117e2a8cc5ea52a623"
     },
     "cover.webp": {
       "bytes": 29788,
@@ -529,7 +529,7 @@
       "sha256": "1231e98935c1461e6af66b42595eaaa9c7bf3b69245ca608f80a94c009956a4c"
     }
   },
-  "runtime": "v1.0.0-9e92c0ab9fd24219",
-  "packageSha256": "9e92c0ab9fd242194ac18f3fa97cdfb3affec7f745c74d5d75fc8d61dc871509",
-  "landingSha256": "aed948bf488b3bd4bf3ba9c99a6290176dcf8cbb3c5da12c971b1ed6c80bf53c"
+  "runtime": "v1.1.0-0ca9712736d554cb",
+  "packageSha256": "0ca9712736d554cbfba249f2186cf90bacca9a02d747444b26108e970a3407dd",
+  "landingSha256": "2d83991560e868ffac4fd42c4a650aad357483cabaf557373dcdc9f3a68597a8"
 }
